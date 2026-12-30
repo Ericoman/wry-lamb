@@ -64,7 +64,9 @@ If you think we have not handled your data properly, you can complain to the dat
 
 ## Children
 
-The game is not directed to children under 16. If you are under 16, please choose **Decline**: we do not want to collect your data. If you are a parent or guardian and think that your child accepted, use **Delete my data** in the game or write to us, and we will help you delete it.
+The game has no minimum age, but in many countries children cannot give this consent by themselves: in Spain it takes 14 years, and up to 16 in other countries of the European Union. If you are younger than that, ask your parent or guardian to choose for you. Otherwise, please choose **Decline**: the game works the same.
+
+If you are a parent or guardian and your child accepted without your permission, use **Delete my data** in the game or write to us, and we will help you delete it.
 
 ## Changes
 
