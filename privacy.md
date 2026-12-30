@@ -55,6 +55,10 @@ We do not share the data with anyone else, unless the law requires it.
 
 By default, Unity Analytics keeps personal data for 13 months and Unity Diagnostics for 90 days.
 
+## Playtests
+
+Playtest versions of the game also save the same gameplay data in a file on the computer where you play, if you accept. If you play on our computer, or send us the file, we keep it only to review the playtest and delete it when we finish the game's development. If we add your name or a code to know which file is yours, we will tell you. You can ask us to delete it at any time.
+
 ## How to change your mind or delete your data
 
 From the main menu of the game, open the consent window again:
