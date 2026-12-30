@@ -24,7 +24,7 @@ Contact: [edu@eduardorico.es](mailto:edu@eduardorico.es)
 
 Only if you accept in the consent window of the game:
 
-- **How you play:** when you start a game and whether it is a new one, skills you unlock, tutorial steps, in-game currency earned and spent, items you collect or remove, abilities you use and runs you finish. All of it is in-game activity: no real money is involved.
+- **How you play:** when you start a game and whether it is a new one, skills you unlock, tutorial steps, in-game currency earned and spent, items you collect or remove, abilities you use, runs you finish and visits to the upgrades screen. All of it is in-game activity: no real money is involved.
 - **Identifiers:** an identifier created at random for each installation of the game, and an identifier of your device. They are not your name, but they let us tell one player's data from another's.
 - **Technical data:** device model, operating system, processor, graphics card, battery level, volume, language and region settings, game version, and when the game starts and ends.
 - **IP address:** Unity receives it when the data is sent. It can be used to learn your approximate location, such as your country.
